@@ -55,8 +55,8 @@ APP_VER					:= 84
 APP_TITLE				:= 3dstube
 APP_DESCRIPTION				:= A faster YouTube client for the 3DS
 APP_AUTHOR				:= Meer
-PRODUCT_CODE				:= CTR-TYT
-UNIQUE_ID				:= 0xBF74D
+PRODUCT_CODE				:= CTR-3DT
+UNIQUE_ID				:= 0xA3D57
 
 BANNER_AUDIO				:= resource/banner.wav
 BANNER_IMAGE				:= resource/banner_legacy.png
