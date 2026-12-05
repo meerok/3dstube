@@ -1,4 +1,8 @@
-# 3dstube
+<p align="center">
+  <img src="images/logo.svg" width="128" alt="3dstube logo">
+</p>
+
+<h1 align="center">3dstube</h1>
 
 A YouTube client for the Nintendo 3DS. It started as a fork of [FourthTube](https://github.com/erievs/fourthtube), which is itself a fork of [ThirdTube](https://github.com/windows-server-2003/ThirdTube), and it exists because both of those stopped playing videos.
 
