@@ -9,7 +9,21 @@ YouTubeHomeResult youtube_load_home_page() {
 		OAuth::refresh_access_token();
 	}
 
-	std::string browse_id = OAuth::is_authenticated() ? "FEwhat_to_watch" : "FEhype_leaderboard";
+	if (!OAuth::is_authenticated()) {
+		// The logged-out browse feeds no longer return anything, but search still works,
+		// so the home page is built from a search for popular videos instead.
+		YouTubeSearchResult search =
+		    youtube_load_search("https://www.youtube.com/results?search_query=popular%20videos%20today");
+		res.error = search.error;
+		for (const auto &item : search.results) {
+			if (item.type == YouTubeSuccinctItem::VIDEO) {
+				res.videos.push_back(item.video);
+			}
+		}
+		return res;
+	}
+
+	std::string browse_id = "FEwhat_to_watch";
 
 	std::string post_content;
 	if (OAuth::is_authenticated()) {
